@@ -17,9 +17,10 @@ This data is published in:
 | PI_S1_R1 | [Link](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/PI_S1_R1.bag) | [Link](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/PI_S1_R1.tar.gz) | Medium. Random motion.               |
 
 ### Calibration and Groundtruth
-Calibration: [https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/calibration.tar.gz](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/calibration.tar.gz)  
-Groundtruth: [https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz)
-
-Our calibration is defined with a tree structure using JSON file. IMU is the child of root. Left camera is the child of imu. And Right camera is the child of left camera. In each section, it includes id, model, calibration, transform etc. 
+* Calibration: 
+  * Download link: [https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/calibration.tar.gz](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/calibration.tar.gz)  
+  * Our calibration is defined with a tree structure using JSON file. IMU is the child of root. Left camera is the child of imu. And Right camera is the child of left camera. In each section, it includes id, model, calibration, transform etc. 
+* Groundtruth: 
+  *  Download link: [https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/groundtruth.tar.gz)
 
 
