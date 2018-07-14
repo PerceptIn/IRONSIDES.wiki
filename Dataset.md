@@ -5,6 +5,7 @@ This dataset is published in:
 * Feng Zheng, Grace Tsai, Zhe Zhang, Shaoshan Liu, Chen-Chi Chu, Hongbing Hu, PI-VIO: Robust and Efficient Stereo Visual Inertial Odometry using Points and Lines, International Conference on Intelligent Robots (IROS 2018). [[arxiv preprint](https://arxiv.org/abs/1803.02403)]
 
 ### Downloads
+
 |  Dataset |                                               ROS bag                                               |                                                 Zipped                                                 |                Comment               |                                                             Preview                                                             |
 |:--------:|:---------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------:|:------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------:|
 |  PI_3030 |  [Link](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/PI_3030.bag) |  [Link](https://s3-us-west-1.amazonaws.com/perceptin-ca/data/Ironsides_Dataset_Release/PI_3030.tar.gz) |        Medium. Random motion.        |  [<img src="https://github.com/PerceptIn/IRONSIDES/blob/master/dataset/PI_3030.png" width="20%">](https://youtu.be/hKvNLF2jemY) |
